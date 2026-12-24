@@ -3,8 +3,8 @@
 Esta plantilla tiene la configuración para generar los talleres:
 
 * Pruebas unitarias
-* Revisión de estilo de programación funcional con Scalastyle
-*
+* Revisión de estilo de programación funcional con Scalafix
+* REPL de Scala 3.9 con las clases del proyecto
 
 ## Uso
 
@@ -20,4 +20,16 @@ Ejecutar en Windows
 gradlew check
 ```
 
+## REPL
 
+En Linux y macOS:
+
+```bash
+./gradlew repl --console plain
+```
+
+En Windows:
+
+```bash
+gradlew repl --console plain
+```
